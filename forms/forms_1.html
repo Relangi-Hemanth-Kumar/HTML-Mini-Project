@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <center>
+    <img src="./pass.jpeg" alt="">
+    </center>
+    <fieldset><legend style="background-color: aqua;">Application details</legend>
+        <table>
+    <form action="./forms_result.html">
+        <tr> 
+        <label for="name">Name : </label> 
+        <input type="text" id = name name =Name >
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <label for="father" > Father Name  <span style="color: red;" >*</span> : </label>
+        <input type="text" id = father name =FatherName required >
+        </tr>
+        <br>
+        <br>
+        <br>
+        <tr>
+        <label for="dob" > DOB :</label>
+        <input type="date" id = father name =dob>  
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <label for="gender"  > Gender :</label>
+        <label for="male" > Male :</label>
+        <input type="radio" id = "male" name = gender >
+        <label for="female" > FeMale :</label>
+        <input type="radio" id = "female" name = gender >
+        </tr>
+        <br>
+        <br>
+        <br>
+        <tr>
+        <label for="age" > Age :</label>
+        <input type="text" id = "Age" name ="age">
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <label for="adhr" > Aadhar Number :</label>
+        <input type="text" id = adhr name =Aadhar maxlength="12" minlength="4">
+        </tr>
+        <br>
+        <br>
+        <br>
+        <label for="wapp" > Whatsapp Number :</label>
+        <input type="text" id = wapp name =Whatsapp maxlength="10" minlength="10">
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <label for="mail"> Email : </label>
+        <input type="email" name="email" id="mail" >
+        <br>
+        <br>
+        <br>
+        <label for="pic"> Photo  <span style="color: red; ">* </span> : </label>
+        <input type="file" name = "choose Your file" id="pic"  required>
+        </table>
+        <br>
+        <br>
+        <br>
+        <input type="submit">
+    </form>
+    
+    </fieldset>
+</body>
+</html>
